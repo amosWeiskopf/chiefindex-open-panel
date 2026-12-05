@@ -1,7 +1,10 @@
 # Chief Index Open Public-Company CEO Tenure and Governance Panel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24875417.svg)](https://doi.org/10.5281/zenodo.24875417)
+
 Primary-filing-sourced open dataset of **37,784 public-company CEO tenures** across **45,722 SEC-registered issuers** (`9,079` active public companies and `36,643` historical/delisted registrants) covering 2003 through December 2026.
 
+- **Zenodo DOI (`v2026.4`)**: https://doi.org/10.5281/zenodo.24875417 (all versions: https://doi.org/10.5281/zenodo.24875416)
 - **Canonical research portal**: https://chiefindex.com/research
 - **Live continuously updated CSV**: https://chiefindex.com/data/open-academic-panel.csv
 - **Methodology**: https://chiefindex.com/methodology
@@ -56,9 +59,10 @@ If you use this dataset in academic papers, journalism, or software, please incl
   title        = {Chief Index Open Public-Company CEO Tenure and Governance Panel (2003 to 2026)},
   year         = {2026},
   month        = dec,
-  publisher    = {Chief Index},
+  publisher    = {Zenodo / Chief Index},
   version      = {2026.4},
-  url          = {https://chiefindex.com/research}
+  doi          = {10.5281/zenodo.24875417},
+  url          = {https://doi.org/10.5281/zenodo.24875417}
 }
 ```
 
