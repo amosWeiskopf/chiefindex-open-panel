@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code in research, journalism, or software, please cite it using the metadata below."
+type: dataset
+title: "Chief Index Open Public-Company CEO Tenure and Governance Panel (2003 to 2026)"
+version: "2026.4"
+date-released: "2026-12-05"
+license: "CC-BY-4.0"
+url: "https://chiefindex.com/research"
+repository-code: "https://github.com/amosWeiskopf/chiefindex-open-panel"
+authors:
+  - family-names: "Weiskopf"
+    given-names: "Amos"
+    affiliation: "Chief Index (Tevelis Limited)"
+keywords:
+  - "CEO turnover"
+  - "corporate governance"
+  - "executive compensation"
+  - "SEC EDGAR"
+  - "Form 8-K"
+  - "public companies"
+  - "executive succession"
+abstract: "Primary-filing-sourced open dataset of 37,784 public-company CEO tenures across 45,722 SEC-registered issuers (2003 to 2026), with persistent Chief Index Executive Identifiers (CIX), CIK/LEI crosswalks, and direct SEC provenance URLs."
