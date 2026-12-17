@@ -80,3 +80,5 @@ Spot a filing amendment or date discrepancy? Every record carries its primary `p
 - Crunchbase organization record: [crunchbase.com/organization/chief-index](https://www.crunchbase.com/organization/chief-index)
 - Companion empirical benchmarks dataset (base rates, GICS turnover, Say-vs-Do audits): [github.com/amosWeiskopf/chiefindex-ceo-benchmarks](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)
 - Bulk CSV exports, Form 8-K succession alerts, Recruiter Pro, and Institutional Data API: [chiefindex.com/pricing](https://chiefindex.com/pricing)
+- Harvard Dataverse archival DOI (in curation review): [10.7910/DVN/IXAFRL](https://doi.org/10.7910/DVN/IXAFRL)
+- Live embeddable CEO scorecard widget: [chiefindex.com/tools/ceo-scorecard-embed/](https://chiefindex.com/tools/ceo-scorecard-embed/)
