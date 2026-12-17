@@ -69,3 +69,12 @@ If you use this dataset in academic papers, journalism, or software, please incl
 ## Corrections
 
 Spot a filing amendment or date discrepancy? Every record carries its primary `provenance_url`. Send corrections with filing URLs to `corrections@chiefindex.com` or via https://chiefindex.com/corrections (logged publicly within 5 business days).
+
+## Open Mirrors and Persistent Identifiers
+
+- Live platform & research hub: [chiefindex.com/research](https://chiefindex.com/research) (9,062 active public companies, 5,756 sitting CEOs, 37,912 sourced tenures)
+- Zenodo archival DOI (CC BY 4.0): [10.5281/zenodo.24875417](https://doi.org/10.5281/zenodo.24875417)
+- Kaggle public dataset: [kaggle.com/datasets/weiskopf/chief-index-sec-ceo-tenure-panel-2003-to-2026](https://www.kaggle.com/datasets/weiskopf/chief-index-sec-ceo-tenure-panel-2003-to-2026)
+- Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-open-ceo-panel](https://huggingface.co/datasets/amoswskpf/chiefindex-open-ceo-panel)
+- Wikidata entity: [Q142668109](https://www.wikidata.org/wiki/Q142668109)
+- Crunchbase organization record: [crunchbase.com/organization/chief-index](https://www.crunchbase.com/organization/chief-index)
