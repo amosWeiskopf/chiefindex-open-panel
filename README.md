@@ -78,3 +78,5 @@ Spot a filing amendment or date discrepancy? Every record carries its primary `p
 - Hugging Face dataset: [huggingface.co/datasets/amoswskpf/chiefindex-open-ceo-panel](https://huggingface.co/datasets/amoswskpf/chiefindex-open-ceo-panel)
 - Wikidata entity: [Q142668109](https://www.wikidata.org/wiki/Q142668109)
 - Crunchbase organization record: [crunchbase.com/organization/chief-index](https://www.crunchbase.com/organization/chief-index)
+- Companion empirical benchmarks dataset (base rates, GICS turnover, Say-vs-Do audits): [github.com/amosWeiskopf/chiefindex-ceo-benchmarks](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)
+- Bulk CSV exports, Form 8-K succession alerts, Recruiter Pro, and Institutional Data API: [chiefindex.com/pricing](https://chiefindex.com/pricing)
