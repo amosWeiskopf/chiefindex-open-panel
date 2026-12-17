@@ -82,3 +82,4 @@ Spot a filing amendment or date discrepancy? Every record carries its primary `p
 - Bulk CSV exports, Form 8-K succession alerts, Recruiter Pro, and Institutional Data API: [chiefindex.com/pricing](https://chiefindex.com/pricing)
 - Harvard Dataverse archival DOI (in curation review): [10.7910/DVN/IXAFRL](https://doi.org/10.7910/DVN/IXAFRL)
 - Live embeddable CEO scorecard widget: [chiefindex.com/tools/ceo-scorecard-embed/](https://chiefindex.com/tools/ceo-scorecard-embed/)
+- LibHunt open-source index: [libhunt.com/r/chiefindex-open-panel](https://www.libhunt.com/r/chiefindex-open-panel)
